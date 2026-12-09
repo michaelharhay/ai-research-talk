@@ -28,4 +28,4 @@ One rule and seven principles for using large language models in research, with 
 
 ## License
 
-The slide content is shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse and adapt it with credit. The University of Pennsylvania logo is not covered by this license.
+The slide content is shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse and adapt it with credit. The University of Pennsylvania logo and the cartoon on slide 3, which is by Jeffrey Morris, PhD, and shown with credit, are not covered by this license.
