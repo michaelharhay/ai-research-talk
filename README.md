@@ -1,9 +1,11 @@
-# Same Team, Better Science, More Reach
+# Human in the Loop
 
-**AI as a research force multiplier.** Slides from a talk to the AI Scientific Working Group, University of Pennsylvania, December 9, 2026.
+**How I use AI across research, teaching and administration.** One rule and seven principles, with worked examples from a clinical trials methods group.
 
 Michael Harhay, PhD
 Center for Clinical Trials Innovation, University of Pennsylvania
+
+These slides began as a talk at the University of Pennsylvania in December 2026, titled "Same Team, Better Science, More Reach. AI as a Research Force Multiplier."
 
 ## View the slides
 
