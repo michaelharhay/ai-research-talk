@@ -1,6 +1,6 @@
-# Human in the Loop
+# Academic in the Loop
 
-**How I use AI across research, teaching and administration.** One rule and seven principles, with worked examples from a clinical trials methods group.
+**How I use AI across research, teaching, and administration.** One rule and seven principles, with worked examples from a clinical trials methods group.
 
 Michael Harhay, PhD
 Center for Clinical Trials Innovation, University of Pennsylvania
